@@ -1,73 +1,72 @@
+# Elegant Spaces
 
+Elegant Spaces is a modern interior design portfolio and product showcase website built with React, TypeScript, Vite, shadcn-ui, and Tailwind CSS.
 
-## Project info
+## Features
 
-**URL**: https://lovable.dev/projects/62d9b859-267e-40f9-a6a5-da832321621c
+- Responsive, elegant UI for interior design inspiration
+- Product showcase with categories (Lighting, Furniture, Wall Art, Curtains)
+- Contact form for project inquiries
+- Modular component structure
+- Fast development with Vite and TypeScript
+- Styled with Tailwind CSS and shadcn-ui
 
-## How can I edit this code?
+## Getting Started
 
-There are several ways of editing your application.
+### Prerequisites
 
-**Use Lovable**
+- [Node.js](https://nodejs.org/) (v16+ recommended)
+- [npm](https://www.npmjs.com/) (comes with Node.js)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/62d9b859-267e-40f9-a6a5-da832321621c) and start prompting.
+### Installation
 
-Changes made via Lovable will be committed automatically to this repo.
+1. **Clone the repository:**
+   ```sh
+   git clone <YOUR_GIT_URL>
+   cd elegant-spaces-react-main
+   ```
 
-**Use your preferred IDE**
+2. **Install dependencies:**
+   ```sh
+   npm install
+   ```
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+3. **Start the development server:**
+   ```sh
+   npm run dev
+   ```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+4. Open [http://localhost:5173](http://localhost:5173) in your browser to view the site.
 
-Follow these steps:
+## Project Structure
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- `src/` - Main source code
+  - `components/` - Reusable UI and page components
+  - `pages/` - Main pages (Home, Products, etc.)
+  - `assets/` - Images and static assets
+  - `hooks/`, `lib/` - Utilities and custom hooks
+- `public/` - Static files (robots.txt, favicon, etc.)
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Scripts
 
-# Step 3: Install the necessary dependencies.
-npm i
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+## Deployment
 
-**Edit a file directly in GitHub**
+You can deploy this project using any static hosting provider (Vercel, Netlify, etc.) or via [Lovable](https://lovable.dev/).
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Customization
 
-**Use GitHub Codespaces**
+- Update content in the `src/pages/` and `src/components/` directories.
+- Add or replace images in `src/assets/`.
+- Adjust styles via Tailwind CSS classes or `tailwind.config.ts`.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## License
 
-## What technologies are used for this project?
+This project is for demonstration and educational purposes.
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/62d9b859-267e-40f9-a6a5-da832321621c) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Made using React, TypeScript, and Tailwind CSS.
